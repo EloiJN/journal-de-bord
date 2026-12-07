@@ -62,3 +62,15 @@ Etude du Git local - [TP Git en local](./document_formation/tp-git-local.pdf)
 * Exercice de question réponse avec le client
 * Rédaction du 
 
+
+
+
+## lundi 07 decembre 2026
+* Mise au point sur les informations projet
+* Correction des US_lot + pull request
+* Correction d'un conflit pull request
+* Revision des US_lot ->  attribution des besoins fonctionnels
+* Rdv avec le Product Owner : 
+    - complement d'information concernant le projet
+    - Eclaircicement des élémentS du TP
+
