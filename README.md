@@ -74,3 +74,8 @@ Etude du Git local - [TP Git en local](./document_formation/tp-git-local.pdf)
     - complement d'information concernant le projet
     - Eclaircicement des élémentS du TP
 
+## mardi 08 décembre 2026
+* Correction des US
+* Ajout des US manquant
+* Réalisation du poker planning
+* Début de la mise a jour du backlog ticket
