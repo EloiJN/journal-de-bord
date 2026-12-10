@@ -79,3 +79,19 @@ Etude du Git local - [TP Git en local](./document_formation/tp-git-local.pdf)
 * Ajout des US manquant
 * Réalisation du poker planning
 * Début de la mise a jour du backlog ticket
+
+## mercredi 09 décembre 2026
+* Poursuite et fin du backlog ticket
+* Evaluation des prioritées de ticket
+* Début de classement des ticket selon l'ordre de priorité
+* Début de préparation du comité de cadrage en vue du rendez vous client
+
+## jeudi 10 décembre 2026
+* Poursuite du comité de cadrage en vue du rendez vous
+* Rendez vous avec le client pour validation du jalon 1
+* Poursuite et fin du backlog priorisé et estimé
+* Poursuite et fin de la note de cadrage
+* Sécurisation du main
+* Mise à jour du tableau TRELLO
+    - mise en place des étiquettes priorité  + bug + docs
+    - Création des US ticket avec étiquettes correspondantes
