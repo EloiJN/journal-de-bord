@@ -95,3 +95,7 @@ Etude du Git local - [TP Git en local](./document_formation/tp-git-local.pdf)
 * Mise à jour du tableau TRELLO
     - mise en place des étiquettes priorité  + bug + docs
     - Création des US ticket avec étiquettes correspondantes
+
+## Vendredi 11 décembre 2026
+* Présentation de Nicolas (Sujet les faille 2026 de PHP)
+* TP - Arborescence - le tri de cartes 
