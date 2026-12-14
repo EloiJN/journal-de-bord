@@ -99,3 +99,8 @@ Etude du Git local - [TP Git en local](./document_formation/tp-git-local.pdf)
 ## Vendredi 11 décembre 2026
 * Présentation de Nicolas (Sujet les faille 2026 de PHP)
 * TP - Arborescence - le tri de cartes 
+
+## Lundi 14 décembre 2026
+* Suite et fin du TP - Arborescence - Schéma d'enchainement
+* Exercice zonning et wireframe, déssiner le wireframe de trois écrans mobile de sont lot US, puis en transcrire une sur écran d'ordinateur.
+* Début de l'exercice prise en main de figma - création du memento figma
