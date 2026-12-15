@@ -104,3 +104,14 @@ Etude du Git local - [TP Git en local](./document_formation/tp-git-local.pdf)
 * Suite et fin du TP - Arborescence - Schéma d'enchainement
 * Exercice zonning et wireframe, déssiner le wireframe de trois écrans mobile de sont lot US, puis en transcrire une sur écran d'ordinateur.
 * Début de l'exercice prise en main de figma - création du memento figma
+
+## Mardi 15 décembre 2026
+* Changement d'outil de maquettage, prise en main de penpot
+    - Organisation d'équipe
+    - plan de travail et guides
+    - mise en page flexible
+    - composants et variantes
+    - Couleursn typographies et jetons
+    - Contraintes et adaptations
+    - Prototype
+    
